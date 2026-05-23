@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.oopworkshop.controller.AddBookController"
+            prefHeight="400.0" prefWidth="600.0">
+
+    <Label text="Title:" layoutX="50" layoutY="50"/>
+    <TextField fx:id="titleField" layoutX="150" layoutY="50" prefWidth="300"/>
+
+    <Label text="Author:" layoutX="50" layoutY="100"/>
+    <TextField fx:id="authorField" layoutX="150" layoutY="100" prefWidth="300"/>
+
+    <Label text="Year:" layoutX="50" layoutY="150"/>
+    <TextField fx:id="yearField" layoutX="150" layoutY="150" prefWidth="300"/>
+
+    <Button text="Save Book" layoutX="150" layoutY="220" onAction="#saveBook"/>
+</AnchorPane>
